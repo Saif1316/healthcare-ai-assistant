@@ -1,0 +1,54 @@
+MEDICATION REFILL POLICY
+Document Type: Clinical Operations Policy
+Department: Pharmacy and Clinical Services
+
+1. PURPOSE
+This document describes how patients can request medication refills and how
+refill requests are reviewed and approved.
+
+2. STANDARD REFILL REQUEST PROCESS
+Patients may request a medication refill through the patient portal, by calling
+their care provider's office, or through their preferred retail pharmacy's refill
+request system. Standard refill requests are typically processed within 2 business
+days.
+
+3. ELIGIBILITY FOR REFILL WITHOUT AN OFFICE VISIT
+A medication may be refilled without requiring an in-person office visit if all of the
+following conditions are met: the medication is already actively prescribed to the
+patient, the prescription has remaining authorized refills or the prescribing
+provider approves a renewal, and the patient's condition has not changed in a
+way that requires clinical reassessment.
+
+4. MEDICATIONS REQUIRING IN-PERSON EVALUATION
+Certain medications, including controlled substances (such as opioids,
+benzodiazepines, and stimulants), require an in-person evaluation before a refill
+can be authorized, in accordance with state and federal prescribing regulations.
+Some chronic disease medications may also require periodic in-person
+monitoring, such as blood pressure checks or lab work, before a refill is approved.
+
+5. REFILL REQUESTS THROUGH TELEHEALTH
+Medication refill requests may be reviewed and approved during a telehealth
+visit, provided the medication is already prescribed to the patient and does not
+fall under the category of medications requiring in-person evaluation. The
+provider may ask follow-up questions during the telehealth visit to confirm the
+medication is still appropriate before authorizing the refill.
+
+6. DENIED REFILL REQUESTS
+If a refill request is denied, the patient is notified with a reason, which may
+include the need for an office visit, an expired prescription, or a change in
+clinical guidelines. Patients are advised to schedule an appointment if a refill is
+denied due to a required evaluation.
+
+7. EMERGENCY OR URGENT REFILL SITUATIONS
+If a patient runs out of a necessary medication and cannot reach their provider in
+time, pharmacies may, at their discretion and in accordance with state law,
+provide a limited emergency supply while the refill request is being processed.
+
+8. PRESCRIPTION TRANSFERS
+Patients who wish to transfer a prescription to a different pharmacy may do so by
+contacting either the new or current pharmacy directly; pharmacies are generally
+able to coordinate prescription transfers with one another.
+
+This is a synthetic policy document created for demonstration purposes only. It
+does not represent the practices of any real healthcare institution and contains no
+real patient data.

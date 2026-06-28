@@ -1,0 +1,59 @@
+HIPAA AND PATIENT PRIVACY GUIDELINES
+Document Type: Compliance Policy
+Department: Privacy and Compliance Office
+
+1. PURPOSE
+This document summarizes how patient health information is protected in
+accordance with the Health Insurance Portability and Accountability Act (HIPAA)
+and outlines staff and system responsibilities for safeguarding Protected Health
+Information (PHI).
+
+2. WHAT IS CONSIDERED PHI
+PHI includes any individually identifiable health information, such as a patient's
+name, date of birth, medical record number, diagnosis, treatment history, or any
+information that could reasonably identify a patient when combined with health
+data.
+
+3. MINIMUM NECESSARY STANDARD
+Staff members may only access, use, or disclose the minimum amount of PHI
+necessary to perform their specific job function. Access to patient records is
+role-based and logged for audit purposes.
+
+4. PATIENT RIGHTS UNDER HIPAA
+Patients have the right to: access and obtain a copy of their medical records,
+request corrections to inaccurate information, receive a list of certain disclosures
+of their PHI, request restrictions on certain uses of their information, and receive
+a Notice of Privacy Practices.
+
+5. PERMITTED DISCLOSURES WITHOUT AUTHORIZATION
+PHI may be disclosed without patient authorization for purposes of treatment,
+payment, and healthcare operations. Disclosures for any other purpose, such as
+marketing or research, generally require written patient authorization unless a
+specific legal exception applies.
+
+6. AI AND AUTOMATED SYSTEMS HANDLING PHI
+Any AI assistant or automated system used in clinical or administrative workflows
+must not be provided with real PHI unless it operates within an approved,
+HIPAA-compliant environment with appropriate Business Associate Agreements
+(BAAs) in place. Synthetic or de-identified data should be used for testing,
+prototyping, and demonstration purposes.
+
+7. DATA BREACH NOTIFICATION
+In the event of a suspected breach of unsecured PHI, the Privacy and Compliance
+Office must be notified within 24 hours of discovery. Depending on the scope of
+the breach, affected patients and regulatory authorities may need to be notified
+within timeframes defined by HIPAA's Breach Notification Rule.
+
+8. THIRD-PARTY VENDORS
+Any third-party vendor or technology partner that creates, receives, maintains, or
+transmits PHI on behalf of the organization must sign a Business Associate
+Agreement and demonstrate compliance with HIPAA Security Rule safeguards,
+including encryption, access controls, and audit logging.
+
+9. TRAINING REQUIREMENTS
+All staff members, including contractors and technology vendors with system
+access, must complete HIPAA privacy and security training annually.
+
+This is a synthetic compliance document created for demonstration purposes
+only. It is intended to illustrate general HIPAA concepts and does not constitute
+legal advice or represent the official policy of any real healthcare institution.

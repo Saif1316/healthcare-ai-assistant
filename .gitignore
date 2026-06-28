@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# Environment / secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Type/linters caches
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Vector store / generated data
+# ---------------------------------------------------------------------------
+# ChromaDB persists its sqlite db and per-collection UUID folders here.
+# Keep the directory itself (so it exists on fresh clone) but ignore its
+# generated contents.
+vector_store/*
+!vector_store/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
+*.log
+logs/
+
+# ---------------------------------------------------------------------------
+# Docker
+# ---------------------------------------------------------------------------
+# (Dockerfiles and docker-compose.yml ARE tracked - only ignoring local
+# override files some setups use)
+docker-compose.override.yml
+
+# ---------------------------------------------------------------------------
+# OS / Editor cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# ---------------------------------------------------------------------------
+# Node (only relevant if any frontend tooling gets added later)
+# ---------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+
+# ---------------------------------------------------------------------------
+# Misc local artifacts
+# ---------------------------------------------------------------------------
+*.zip
+*.tar.gz
+.cache/

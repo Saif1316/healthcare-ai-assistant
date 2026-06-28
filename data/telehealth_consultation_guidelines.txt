@@ -1,0 +1,62 @@
+TELEHEALTH CONSULTATION GUIDELINES
+Document Type: Clinical Operations Guideline
+Department: Virtual Care Services
+
+1. PURPOSE
+This document describes how telehealth consultations are conducted, what
+conditions are appropriate for telehealth, and what patients should expect during
+a virtual visit.
+
+2. WHAT IS TELEHEALTH AT OUR FACILITY
+Telehealth consultations are live video appointments conducted through our
+secure patient portal, allowing patients to consult with a provider remotely
+without visiting the facility in person.
+
+3. APPROPRIATE USES FOR TELEHEALTH
+Telehealth is generally appropriate for: follow-up visits for chronic condition
+management, medication refill reviews (where in-person evaluation is not
+required), minor acute concerns such as colds, rashes, or allergies, mental health
+counseling sessions, and general consultations that do not require a physical
+examination or diagnostic testing.
+
+4. CONDITIONS NOT SUITABLE FOR TELEHEALTH
+Telehealth visits are not appropriate for emergencies, conditions requiring
+physical examination (such as suspected fractures or abdominal pain of unclear
+origin), or situations requiring immediate diagnostic imaging or lab work. Patients
+with these concerns are directed to in-person care or emergency services.
+
+5. TECHNICAL REQUIREMENTS
+Patients need a device with a camera and microphone (smartphone, tablet, or
+computer), a stable internet connection, and the patient portal app or web
+browser access. A private, well-lit space is recommended for the consultation.
+
+6. SCHEDULING A TELEHEALTH VISIT
+Telehealth visits can be scheduled the same way as in-person visits, through the
+patient portal, call center, or in-person registration, by selecting the "telehealth"
+option for eligible departments.
+
+7. DURING THE TELEHEALTH VISIT
+At the start of the visit, the provider verifies the patient's identity and confirms
+their current location for safety and regulatory purposes. The provider then
+reviews the reason for the visit, asks relevant questions, and may visually assess
+symptoms when applicable (for example, a skin rash).
+
+8. MEDICATION REFILLS DURING TELEHEALTH
+Medication refill requests may be reviewed during telehealth visits. If the
+medication is already prescribed to the patient and does not require an
+in-person evaluation, the provider may approve the refill directly during the
+telehealth consultation.
+
+9. FOLLOW-UP AFTER TELEHEALTH
+After the telehealth visit, a visit summary is made available in the patient portal,
+including any new instructions, prescriptions, or recommendations for further
+in-person care if needed.
+
+10. PRIVACY DURING TELEHEALTH
+Patients are advised to take telehealth calls in a private location to protect their
+own confidentiality. All telehealth sessions are conducted over an encrypted,
+HIPAA-compliant video platform.
+
+This is a synthetic guideline document created for demonstration purposes only.
+It does not represent the practices of any real healthcare institution and contains
+no real patient data.

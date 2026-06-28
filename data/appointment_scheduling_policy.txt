@@ -1,0 +1,51 @@
+APPOINTMENT SCHEDULING POLICY
+Document Type: Operational Policy
+Department: Patient Access Services
+
+1. PURPOSE
+This document outlines how patients can schedule, reschedule, and cancel
+appointments across departments at our facility.
+
+2. SCHEDULING CHANNELS
+Patients may schedule appointments through three channels: the online patient
+portal, the patient access call center (available Monday-Saturday, 8 AM to 7 PM),
+and in-person at any registration desk.
+
+3. DEPARTMENT-SPECIFIC SCHEDULING WINDOWS
+- Cardiology: Appointments are available Monday through Friday, 9 AM to 5 PM.
+  New patient consultations require a 2-week advance booking window.
+- Dermatology: Appointments are available Tuesday through Saturday, 10 AM to 6
+  PM. Same-day slots are occasionally available for urgent skin concerns.
+- General Medicine / Primary Care: Appointments are available Monday through
+  Saturday, 8 AM to 6 PM, including same-day sick visits subject to availability.
+- Pediatrics: Appointments are available Monday through Friday, 9 AM to 5 PM,
+  with extended hours on Wednesdays until 8 PM.
+
+4. APPOINTMENT CONFIRMATION
+All appointments are confirmed via SMS and email within 1 hour of booking. A
+reminder is sent 24 hours before the scheduled appointment time.
+
+5. RESCHEDULING AND CANCELLATION
+Patients may reschedule or cancel an appointment up to 4 hours before the
+scheduled time without penalty through the patient portal or by calling the access
+center. Cancellations made with less than 4 hours' notice may be marked as a
+late cancellation in the patient's record.
+
+6. NO-SHOW POLICY
+Patients who miss an appointment without prior cancellation are marked as a
+no-show. After two no-shows within a 12-month period, patients may be required
+to confirm appointments by phone before future bookings are finalized.
+
+7. TELEHEALTH SCHEDULING
+Telehealth appointments follow the same scheduling windows as their
+corresponding in-person department, where telehealth is offered. Patients should
+ensure they have a stable internet connection and a private space for the
+consultation.
+
+8. WALK-IN AVAILABILITY
+Walk-in appointments are accepted only at the General Medicine department on a
+first-come, first-served basis, subject to same-day provider availability.
+
+This is a synthetic policy document created for demonstration purposes only. It
+does not represent the practices of any real healthcare institution and contains no
+real patient data.

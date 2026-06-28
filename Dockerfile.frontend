@@ -1,0 +1,24 @@
+# Dockerfile.frontend - Healthcare AI Assistant Frontend
+#
+# The frontend is a single static HTML file (no build step), so we just
+# serve it with a minimal nginx image. This keeps the demo simple and
+# avoids any frontend build tooling that could fail mid-presentation.
+
+FROM nginx:alpine
+
+# Remove default nginx welcome page and replace with our app
+RUN rm -rf /usr/share/nginx/html/*
+COPY frontend/index.html /usr/share/nginx/html/index.html
+COPY frontend/config.js /usr/share/nginx/html/config.js
+COPY frontend/docker-entrypoint.sh /docker-entrypoint.sh
+RUN chmod +x /docker-entrypoint.sh
+
+EXPOSE 80
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+    CMD wget -q --spider http://localhost:80/ || exit 1
+
+# Default API_BASE_URL can be overridden at runtime via docker-compose
+ENV API_BASE_URL=http://localhost:8000
+
+ENTRYPOINT ["/docker-entrypoint.sh"]

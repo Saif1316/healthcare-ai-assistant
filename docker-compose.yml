@@ -1,0 +1,51 @@
+# docker-compose.yml
+#
+# Runs the full Healthcare AI Assistant stack: FastAPI backend + static
+# frontend, networked together. Run with:
+#
+#   docker compose up --build
+#
+# Then open http://localhost:3000 in your browser.
+#
+# Required: a .env file in this directory with at least GROQ_API_KEY set
+# (copy .env.example to .env and fill in your key).
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: healthcare-ai-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      # Persist the vector store across container restarts so re-ingestion
+      # isn't required every time the container is recreated.
+      - ./vector_store:/app/vector_store
+      # Mount data read-only so documents can be edited on the host and
+      # re-ingested without rebuilding the image.
+      - ./data:/app/data:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: healthcare-ai-frontend
+    ports:
+      - "3000:80"
+    environment:
+      # From the browser's point of view, the backend is reachable at
+      # localhost:8000 since that port is published to the host above.
+      - API_BASE_URL=http://localhost:8000
+    depends_on:
+      - backend
+    restart: unless-stopped

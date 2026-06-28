@@ -1,0 +1,51 @@
+INSURANCE ELIGIBILITY FAQ
+Document Type: Patient FAQ
+Department: Billing and Insurance Services
+
+Q1: How do I know if my insurance plan is accepted at this facility?
+A: You can verify whether your insurance plan is in-network by calling our billing
+department or checking the insurance verification tool on the patient portal.
+Most major commercial PPO and HMO plans, as well as Medicare and Medicaid,
+are accepted, but coverage varies by department and provider.
+
+Q2: What information is needed to verify my insurance eligibility?
+A: You will need your insurance card, member ID number, group number (if
+applicable), and date of birth. For dependents, the primary policyholder's
+information may also be required.
+
+Q3: When is insurance eligibility verified before an appointment?
+A: Eligibility is typically verified 48 to 72 hours before a scheduled appointment.
+Patients are notified if any issues are found with their coverage, such as an
+inactive policy or a plan that does not cover the requested service.
+
+Q4: What happens if my insurance is not active or cannot be verified?
+A: If insurance cannot be verified, the patient will be contacted by the billing
+department before the appointment. Patients may choose to proceed as
+self-pay, provide updated insurance information, or reschedule.
+
+Q5: Are referrals required for specialist visits?
+A: Referral requirements depend on the specific insurance plan. HMO plans
+typically require a referral from a primary care provider before seeing a
+specialist. PPO plans generally do not require a referral.
+
+Q6: How can I find out my co-pay or deductible amount?
+A: Co-pay and deductible amounts are specific to each insurance plan and are
+not stored in our system beyond what your insurer provides at the time of
+verification. Patients should contact their insurance provider directly for exact
+cost-sharing details, or ask our billing team for an estimate based on verified
+benefits.
+
+Q7: Does insurance cover telehealth visits?
+A: Many insurance plans cover telehealth visits the same way they cover
+in-person visits, but coverage can vary. Patients are advised to confirm
+telehealth coverage with their insurance provider prior to scheduling a
+telehealth appointment.
+
+Q8: What if I do not have insurance?
+A: Patients without insurance coverage may be offered a self-pay rate or may
+qualify for a financial assistance program. Our financial counseling team can
+provide more information on available options.
+
+This is a synthetic FAQ document created for demonstration purposes only. It
+does not represent the practices of any real healthcare institution, insurer, or
+billing entity, and contains no real patient data.
